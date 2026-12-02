@@ -1,10 +1,10 @@
 # challenge_motiva_cma
-Centro Inteligente de Monitoramento de Ativos Rodoviários —  FIAP, Enterprise Challenge Sprint 1 Motiva 2026
+#Centro Inteligente de Monitoramento de Ativos Rodoviários —  FIAP, Enterprise Challenge Sprint 1 Motiva 2026
 Curso: Ciência da Computação
 
 Etapa: Sprint 1 — Pesquisa e Documentação
 
-Integrantes
+## Integrantes
 
 Rafael de Almeida Irineu, RM 574613
 
@@ -14,14 +14,14 @@ A Motiva é uma empresa de infraestrutura de mobilidade que atua na operação d
 Para garantir a segurança dos usuários e a continuidade dos serviços, são utilizados diversos equipamentos tecnológicos que auxiliam no monitoramento do tráfego, na comunicação com os motoristas, na identificação de acidentes e no acompanhamento das condições climáticas.
 Esses equipamentos geram informações constantemente, como alarmes, registros de funcionamento e históricos de manutenção. Entretanto, a distribuição desses dados em diferentes sistemas e planilhas dificulta a identificação de problemas e a definição das prioridades de atendimento.
 
-2- Objetivo do projeto
+## 2- Objetivo do projeto
 
 O projeto tem como objetivo propor o desenvolvimento de um Centro Inteligente de Monitoramento de Ativos Rodoviários (CMA), capaz de centralizar informações, identificar anomalias, calcular indicadores de saúde dos equipamentos e recomendar ações de manutenção de acordo com o risco e o impacto operacional.
 A proposta busca auxiliar os gestores na tomada de decisões, contribuindo para a redução de falhas inesperadas e para a continuidade dos serviços rodoviários.
 
-3- Frente 1 — Contexto e problema
+## 3- Frente 1 — Contexto e problema
 
-3.1- Equipamentos tecnológicos rodoviários
+### 3.1- Equipamentos tecnológicos rodoviários
 
 Os Sistemas Inteligentes de Transporte (ITS) são utilizados nas operações rodoviárias para melhorar a segurança, o monitoramento e a fluidez do tráfego.
 Com base na apresentação oficial da Motiva e nos materiais da Agência Nacional de Transportes Terrestres (ANTT), foram identificados cinco equipamentos relevantes para o desenvolvimento do CMA:
@@ -32,7 +32,7 @@ Com base na apresentação oficial da Motiva e nos materiais da Agência Naciona
 - Callbox — Dispositivo de comunicação de emergência.
 Esses equipamentos possuem funções diferentes, mas contribuem diretamente para o funcionamento das rodovias e para a segurança dos usuários.
 
-3.2- Aprofundamento — Opção A: Análise de equipamentos rodoviários
+### 3.2- Aprofundamento — Opção A: Análise de equipamentos rodoviários
 
 A tabela abaixo apresenta as funções dos equipamentos, possíveis falhas, informações que podem ser monitoradas e consequências de sua indisponibilidade.
 
@@ -47,7 +47,7 @@ A tabela abaixo apresenta as funções dos equipamentos, possíveis falhas, info
 As possíveis falhas e variáveis de monitoramento apresentadas são propostas técnicas para o desenvolvimento do sistema, não representando registros reais de ocorrências da Motiva.
 A disponibilidade dessas informações dependerá dos sensores e sistemas existentes em cada equipamento.
 
-3.3- Tipos de manutenção
+### 3.3- Tipos de manutenção
 
 Existem diferentes estratégias de manutenção que podem ser aplicadas aos equipamentos rodoviários.
 
@@ -63,7 +63,7 @@ Exemplo: realizar inspeções periódicas nas conexões elétricas de um painel 
 Utiliza dados e históricos de funcionamento para identificar sinais de degradação e antecipar possíveis falhas.
 Exemplo: identificar um aumento progressivo na temperatura interna de uma câmera e recomendar uma inspeção antes que ela pare de funcionar.
 
-3.4- Comparação entre as estratégias de manutenção
+### 3.4- Comparação entre as estratégias de manutenção
 
 | Característica | Corretiva | Preventiva | Preditiva |
 |---|---|---|---|
@@ -74,7 +74,7 @@ Exemplo: identificar um aumento progressivo na temperatura interna de uma câmer
 
 A manutenção preditiva é especialmente relevante para a proposta do CMA, pois permite acompanhar continuamente a condição dos equipamentos e identificar alterações em seu comportamento.
 
-3.5- Análise do problema
+### 3.5- Análise do problema
 
 A quantidade de alarmes de um equipamento não deve ser utilizada como único critério para determinar sua prioridade de manutenção.
 Por exemplo, uma câmera pode apresentar diversos alarmes de comunicação sem perder completamente sua funcionalidade, enquanto um Callbox pode apresentar apenas uma falha e ficar impossibilitado de realizar chamadas de emergência.
@@ -87,13 +87,13 @@ Por esse motivo, a proposta inicial do CMA considera três fatores principais:
 
 A combinação desses fatores permitirá estabelecer prioridades de manutenção mais coerentes com as necessidades da operação.
 
-3.6- Conclusão da Frente 1
+### 3.6- Conclusão da Frente 1
 
 A análise dos equipamentos demonstra a importância de acompanhar não apenas as falhas existentes, mas também os sinais de degradação que podem comprometer seu funcionamento.
 A centralização dos dados em uma única plataforma poderá facilitar a identificação de problemas, melhorar o planejamento das intervenções e apoiar a tomada de decisões.
 A partir dessa análise, será desenvolvido um modelo de indicadores que permita representar numericamente a condição dos equipamentos e auxiliar na classificação das prioridades de manutenção.
 
-Referências
+## Referências
 
 - MOTIVA; FIAP. Inovação Aberta FIAP — Challenge 2026.2: Ciência da Computação. Apresentação oficial, 2026. Slides 2 a 4, 7 e 12 a 16.
 - ANTT. Resolução nº 6.000, de 1º de dezembro de 2022. Disponível em: https://anttlegis.antt.gov.br/action/TematicaAction.php?acao=abrirVinculos&cod_menu=7220&cod_modulo=392&cotematica=20166333
