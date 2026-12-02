@@ -51,15 +51,15 @@ A disponibilidade dessas informações dependerá dos sensores e sistemas existe
 
 Existem diferentes estratégias de manutenção que podem ser aplicadas aos equipamentos rodoviários.
 
--Manutenção corretiva
+#### Manutenção corretiva
 É realizada para corrigir um defeito ou recuperar o funcionamento de um equipamento após uma falha.
 Exemplo: substituir uma câmera que deixou de transmitir imagens ao centro de controle.
 
--Manutenção preventiva
+#### Manutenção preventiva
 É realizada de forma planejada, considerando períodos de utilização, inspeções ou cronogramas estabelecidos.
 Exemplo: realizar inspeções periódicas nas conexões elétricas de um painel de mensagens.
 
--Manutenção preditiva
+#### Manutenção preditiva
 Utiliza dados e históricos de funcionamento para identificar sinais de degradação e antecipar possíveis falhas.
 Exemplo: identificar um aumento progressivo na temperatura interna de uma câmera e recomendar uma inspeção antes que ela pare de funcionar.
 
